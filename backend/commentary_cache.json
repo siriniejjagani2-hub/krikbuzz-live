@@ -1,0 +1,65 @@
+{
+  "4 runs": [
+    "A clean strike sends the ball racing to the fence.",
+    "The bat meets the ball perfectly, and it rolls to the boundary.",
+    "A powerful drive carries the ball over the rope for four.",
+    "The shot is timed well, finding the gap and reaching the edge.",
+    "The boundary is secured with a confident, well\u2011placed hit."
+  ],
+  "1 runs": [
+    "A crisp single is taken to rotate the strike.",
+    "The batsman nudges the ball into the gap for a quick run.",
+    "A tidy single brings the fielders into action.",
+    "He slides the ball past the bowler and scampers for one.",
+    "A swift single adds momentum to the innings."
+  ],
+  "0 runs": [
+    "A solid defensive shot leaves the ball dead in the outfield.",
+    "The bowler nails the line, and the batsman can\u2019t find a gap.",
+    "A perfectly pitched delivery forces a dot ball.",
+    "The batsman plays it safe, and the run tally stays unchanged.",
+    "A quiet moment as the ball is returned without any runs."
+  ],
+  "wicket": [
+    "What a stunning dismissal!",
+    "The bowler has struck gold with that breakthrough.",
+    "A brilliant piece of bowling to claim the wicket.",
+    "That delivery turned the tide with a clean bowler\u2019s strike.",
+    "An impressive moment as the batter walks off the field."
+  ],
+  "2 runs": [
+    "A neat push into the gap yields two runs.",
+    "The ball rolls gently past the fielders, allowing a quick double.",
+    "A crisp flick sends the batters scrambling for a couple of runs.",
+    "The striker finds a soft spot and secures two runs.",
+    "A tidy drive finds the boundary line short of four, earning two runs."
+  ],
+  "6 runs": [
+    "What a thunderous hit, sailing over the boundary for six!",
+    "The ball rockets high and clears the ropes, a perfect six.",
+    "A clean strike sends the ball racing to the fence for six runs.",
+    "That swing is pure power, sending the ball beyond the boundary.",
+    "An explosive shot, the batsman dispatches it for a six."
+  ],
+  "3 runs": [
+    "He flicks it past mid\u2011wicket for a quick three.",
+    "A neat drive rolls to the boundary, earning three runs.",
+    "He cuts it hard, and the ball races to the fence for three.",
+    "A solid push through the covers brings three runs.",
+    "He glances it past point, and the batsmen sprint three."
+  ],
+  "wide": [
+    "What a wayward delivery\u2014it's a wide!",
+    "The umpire signals a wide, adding another run to the batting side.",
+    "A misdirected ball, and the fielding side concedes a wide.",
+    "That one sails past the batsman\u2014wide call!",
+    "The bowler's errant line results in yet another wide."
+  ],
+  "no_ball": [
+    "A wild delivery sails over the popping crease.",
+    "The umpire signals a front\u2011foot no\u2011ball.",
+    "Free hit coming up after that overstep.",
+    "The bowler's rhythm is broken by the illegal delivery.",
+    "The fielding side sighs as the extra run is added."
+  ]
+}
