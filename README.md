@@ -176,7 +176,7 @@ Enter a secure password when prompted.
 - AI services are subject to provider quotas.
 - Commentary uses cached AI-generated templates rather than a fresh AI request for every delivery.
 - Single-instance SQLite and WebSocket polling are used in the current implementation.
-- Production deployment and final performance verification are pending.
+- - Production deployment is completed on Vercel and Render. Local functional tests passed; full-scale performance testing remains unverified.
 
 ## AI Usage Disclosure
 
