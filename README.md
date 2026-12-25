@@ -160,7 +160,7 @@ Enter a secure password when prompted.
 | Chat moderation | Passed |
 | AI question answering | Passed |
 | WebSocket reconnection | Passed |
-| 50-client WebSocket load test | Pending confirmation |
+| 50-client WebSocket load test | Passed on Render: 50/50 clients received the same ball with 300 ms delivery spread  |
 
 ## Security
 
@@ -176,7 +176,8 @@ Enter a secure password when prompted.
 - AI services are subject to provider quotas.
 - Commentary uses cached AI-generated templates rather than a fresh AI request for every delivery.
 - Single-instance SQLite and WebSocket polling are used in the current implementation.
-- - Production deployment is completed on Vercel and Render. Local functional tests passed; full-scale performance testing remains unverified.
+- Production deployment is completed on Vercel and Render. The 50-client single-ball delivery test passed; sustained performance testing remains unverified.
+- Free Render hosting may sleep during inactivity and reset SQLite data.
 
 ## AI Usage Disclosure
 
