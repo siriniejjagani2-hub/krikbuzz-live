@@ -190,3 +190,19 @@ Ejjagani Sirini
 B.Tech – Electronics and Communication Engineering (ECE)
 
 Institute of Aeronautical Engineering, Hyderabad.
+
+## Live Deployment
+
+- Frontend: https://krikbuzz-live-sandy.vercel.app/
+- Backend: https://krikbuzz-live-7ys5.onrender.com/
+- API Docs: https://krikbuzz-live-7ys5.onrender.com/docs
+
+## Demo Account
+
+- Email: demo.fan@example.com
+- Password: KrikbuzzDemo@2026
+- Role: Fan
+
+This account is intended for evaluator testing only.
+If the account becomes unavailable after a hosting reset,
+evaluators can register a new fan account.
